@@ -1,6 +1,7 @@
 
 # Project Documentation
 
+
 Central documentation index for the E-Commerce project.
 
 This documentation covers the core modules, business workflows, database architecture, and implementation decisions.
